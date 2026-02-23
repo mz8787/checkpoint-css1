@@ -1,0 +1,43 @@
+/* nav a {
+            text-decoration: none;
+            color: darkgray;
+            font-size: 64px;
+            font-family: fantasy;
+        } */
+* {
+  font-family: Roboto, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+nav a:visited {
+  color: darkgray;
+}
+
+nav a:hover {
+  color: lightgray;
+}
+
+nav {
+  display: inline;
+  justify-content: space-evenly;
+  background-color: rgb(170, 121, 57);
+  margin: 8px 8px;
+  padding: 24px 24px;
+}
+
+footer {
+  display: flex;
+  background-color: rgb(209, 201, 201);
+  color: black;
+  padding: 20px;
+  text-align: center;
+  justify-content: center;
+}
+
+footer i {
+  font-size: 24px;
+  margin: 0 10px;
+  color: darkblue;
+}
+
+footer i:hover {
+  color: #007bff;
+}
